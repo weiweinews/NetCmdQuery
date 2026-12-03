@@ -1,0 +1,1644 @@
+in interface configuration mode	在接口配置模式下
+in template configuration mode	在模板配置模式下
+controller configuration mode	控制器配置模式
+in global configuration mode	在全局配置模式下
+in router configuration mode	在路由器配置模式下
+interface configuration mode	接口配置模式
+template configuration mode	模板配置模式
+this command was introduced	引入此命令
+automatic reauthentication	自动重新认证
+in line configuration mode	在线路配置模式下
+global configuration mode	全局配置模式
+reauthentication interval	重新认证间隔
+reauthentication-interval	重新认证间隔
+router configuration mode	路由器配置模式
+in privileged EXEC mode	在特权 EXEC 模式下
+interface configuration	接口配置
+line configuration mode	线路配置模式
+no form of this command	此命令的 no 形式
+template configuration	模板配置
+authorization profile	授权配置文件
+in configuration mode	在配置模式下
+global configuration	全局配置
+privileged exec mode	特权 EXEC 模式
+router configuration	路由器配置
+in conjunction with	结合
+inactivity interval	空闲间隔
+route distinguisher	路由区分符
+configuration mode	配置模式
+line configuration	线路配置
+neighbor discovery	邻居发现
+authenticates the	认证
+in user EXEC mode	在用户 EXEC 模式下
+number of entries	表项数
+number of seconds	秒数
+to reauthenticate	重新认证
+authorized ports	已授权端口
+encapsulates the	封装
+graceful-restart	平滑重启
+management plane	管理平面
+management-plane	管理平面
+reauthentication	重新认证
+synchronizes the	同步
+this command was	该命令为
+use this command	使用此命令
+authorized port	已授权端口
+deactivates the	停用
+device-tracking	设备跟踪
+diagnostic mode	诊断模式
+disconnects the	断开
+distance-vector	距离矢量
+distributes the	分发
+drop precedence	丢弃优先级
+establishes the	建立
+interface range	接口范围
+ip source guard	IP 源防护
+privileged EXEC	特权 EXEC
+programmability	可编程
+route reflector	路由反射器
+session-timeout	会话超时
+to authenticate	认证
+use the command	使用该命令
+use the no form	使用 no 形式
+vlan assignment	VLAN 下发
+with respect to	关于
+access-control	访问控制
+advertises the	通告
+arp inspection	ARP 检测
+authentication	认证
+authorizes the	授权
+classifies the	分类
+command output	命令输出
+configurations	配置
+configures the	配置
+determines the	确定
+edge computing	边缘计算
+implementation	实施
+in addition to	除…外
+in response to	响应
+label-switched	标签交换
+load-balancing	负载均衡
+period of time	时间段
+reauthenticate	重新认证
+recommendation	建议
+running-config	运行配置
+service module	服务模块
+service-module	服务模块
+service-policy	服务策略
+simultaneously	同时
+standby switch	备交换机
+startup-config	启动配置
+terminates the	终止
+the default is	缺省值为
+to encapsulate	封装
+to synchronize	同步
+translates the	转换
+user exec mode	用户 EXEC 模式
+with regard to	关于
+activates the	激活
+active switch	主交换机
+address-table	地址表
+advertise the	通告
+advertisement	通告
+audit session	审计会话
+authenticated	已认证
+authenticates	认证
+authenticator	认证方
+authorization	授权
+automatically	自动
+best practice	最佳实践
+between which	在此期间
+certification	认证
+confederation	联盟
+configuration	配置
+configure the	配置
+consideration	考虑事项
+control plane	控制平面
+control-plane	控制平面
+default value	缺省值
+device sensor	设备感知
+dhcp snooping	DHCP 侦听
+encapsulation	封装
+functionality	功能
+generates the	生成
+indicates the	指示
+informational	提示
+modifications	修改
+notifications	通知
+port security	端口安全
+port-security	端口安全
+prerequisites	前置条件
+publishes the	发布
+redirects the	重定向
+regardless of	无论
+registers the	注册
+relationships	关系
+restricts the	限制
+specifies the	指定
+split-horizon	水平分割
+storm control	风暴控制
+sub-interface	子接口
+subinterfaces	子接口
+syslog server	Syslog 服务器
+the following	以下
+time interval	时间间隔
+to disconnect	断开
+to distribute	分发
+vulnerability	漏洞
+according to	根据
+architecture	架构
+auth manager	认证管理器
+authenticate	认证
+backs up the	备份
+captures the	捕获
+certificates	证书
+collects the	收集
+command mode	命令模式
+connects the	连接
+controls the	控制
+converts the	转换
+default form	缺省形式
+destinations	目的
+disables the	禁用
+disconnected	已断开
+displays the	显示
+encapsulated	封装
+encapsulates	封装
+encrypts the	加密
+establishing	建立
+etherchannel	以太通道
+forwards the	转发
+greater than	大于
+identify the	识别
+idle-timeout	空闲超时
+in the range	在范围内
+increase the	增加
+installs the	安装
+map-resolver	映射解析器
+model-driven	模型驱动
+modification	修改
+monitor mode	监控模式
+monitors the	监控
+notification	通知
+optimize the	优化
+particularly	特别
+prevents the	防止
+provides the	提供
+receives the	接收
+redistribute	重分发
+relationship	关系
+requests the	请求
+respectively	分别
+restores the	恢复
+restrictions	限制
+route target	路由目标
+subscription	订阅
+successfully	成功地
+switches the	交换
+synchronized	已同步
+synchronizes	同步
+the range is	范围为
+this command	此命令
+to advertise	通告
+to authorize	授权
+to configure	配置
+to determine	确定
+to establish	建立
+to terminate	终止
+to translate	转换
+upgrades the	升级
+validate the	验证
+verification	验证
+verifies the	验证
+a number of	若干
+accepts the	接受
+access port	接入端口
+access-list	访问控制列表
+advertising	通告
+aggregation	聚合
+application	应用
+applies the	应用
+assigns the	分配
+certificate	证书
+configuring	配置
+connections	连接
+contain the	包含
+creates the	创建
+credentials	凭证
+deactivates	停用
+decapsulate	解封装
+deletes the	删除
+description	描述
+destination	目的
+dhcp server	DHCP 服务器
+disable the	禁用
+disconnects	断开连接
+display the	显示
+distributes	分发
+enables the	启用
+encapsulate	封装
+established	已建立
+establishes	建立
+exclude the	排除
+exports the	导出
+feature set	特性集
+file-system	文件系统
+filters the	过滤
+for example	例如
+guest shell	访客 shell
+identifiers	标识符
+imports the	导入
+improve the	改善
+in addition	另外
+in order to	为了
+include the	包括
+information	信息
+instance-id	实例 ID
+isolate the	隔离
+manages the	管理
+marker-name	标记名
+matches the	匹配
+mirrors the	镜像
+monitor the	监控
+packet flow	报文流
+packet loss	丢包
+path-vector	路径矢量
+performance	性能
+permanently	永久
+permissions	权限
+polices the	监管
+power level	功率级别
+prevent the	避免
+protect the	保护
+provide the	提供
+queries the	查询
+recommended	建议的
+records the	记录
+recover the	恢复
+rejects the	拒绝
+reloads the	重新加载
+removes the	删除
+reports the	报告
+require the	要求
+resolve the	解析
+restriction	限制
+returns the	返回
+rommon mode	ROMMON 模式
+scalability	可扩展性
+selects the	选择
+specify the	指定
+subnet-mask	子网掩码
+support the	支持
+synchronize	同步
+temperature	温度
+temporarily	临时
+the command	该命令
+the default	缺省值
+to activate	激活
+to classify	分类
+to discover	发现
+to generate	生成
+to identify	识别
+to increase	增加
+to optimize	优化
+to redirect	重定向
+to referred	称为
+to register	注册
+to restrict	限制
+to validate	校验
+translation	转换
+tunnels the	隧道
+unavailable	不可用
+unconfigure	取消配置
+utilization	利用率
+accounting	计费
+additional	附加的
+advertised	通告
+advertises	通告
+allows the	允许
+as follows	如下
+assignment	分配
+associated	关联的
+associates	关联
+authorized	已授权
+authorizes	授权
+automation	自动化
+by default	缺省情况下
+change the	更改
+checks the	检查
+choose the	选择
+classified	已分类
+classifier	分类器
+classifies	分类
+clears the	清除
+compliance	合规
+configured	配置
+configures	配置
+congestion	拥塞
+connecting	连接
+connection	连接
+containers	容器
+controlled	受控的
+controller	控制器
+copies the	复制
+create the	创建
+credential	凭证
+data plane	数据平面
+data-plane	数据平面
+datacenter	数据中心
+deactivate	停用
+decryption	解密
+define the	定义
+delete the	删除
+deployment	部署
+deregister	注销
+detect the	检测
+determined	确定
+determines	确定
+dhcp relay	DHCP 中继
+disconnect	断开连接
+discovered	发现
+distribute	分发
+dns server	DNS 服务器
+efficiency	效率
+enable the	启用
+encryption	加密
+ensure the	确保
+especially	尤其
+expiration	到期
+expire the	过期
+explicitly	显式
+filesystem	文件系统
+forwarding	转发
+generating	生成
+guidelines	指南
+identified	已识别
+identifier	标识符
+identifies	识别
+identities	身份
+implicitly	隐式
+in case of	如果
+in seconds	秒
+interfaces	接口
+introduced	引入
+learns the	学习
+limits the	限制
+link-state	链路状态
+management	管理
+map-server	映射服务器
+modify the	修改
+monitoring	监控
+ntp server	NTP 服务器
+parameters	参数
+particular	特定
+permission	权限
+permit the	允许
+policy-map	策略映射
+port-group	端口组
+precedence	优先级
+preventing	防止
+previously	此前
+prioritize	优先处理
+privileges	特权
+pseudowire	伪线
+queues the	排队
+redirected	重定向
+reduce the	减少
+redundancy	冗余
+registered	已注册
+remove the	删除
+resets the	重置
+restricted	受限的
+revoke the	撤销
+routes the	路由
+scheduling	调度
+secure the	保护
+select the	选择
+setup mode	设置模式
+shapes the	整形
+snmp agent	SNMP 代理
+specifying	指定
+starts the	启动
+statistics	统计
+successful	成功
+supervisor	主控板
+supplicant	请求方
+switchover	倒换
+terminated	终止
+terminates	终止
+thresholds	阈值
+throughout	贯穿
+throughput	吞吐量
+to back up	备份
+to capture	捕获
+to collect	收集
+to connect	连接
+to contain	包含
+to control	控制
+to convert	转换
+to disable	禁用
+to display	显示
+to encrypt	加密
+to exclude	排除
+to forward	转发
+to improve	改善
+to include	包括
+to install	安装
+to isolate	隔离
+to monitor	监控
+to prevent	防止
+to provide	提供
+to publish	发布
+to receive	接收
+to recover	恢复
+to release	释放
+to request	请求
+to require	要求
+to reserve	保留
+to resolve	解析
+to restore	恢复
+to specify	指定
+to support	支持
+to upgrade	升级
+topologies	拓扑
+translated	已转换
+translates	转换
+validation	校验
+verify the	校验
+activated	已激活
+activates	激活
+addresses	地址
+adjacency	邻接关系
+advertise	通告
+aggregate	聚合
+allow the	允许
+amount of	数量为
+arguments	参数
+associate	关联
+attempted	尝试
+audit the	审计
+authorize	授权
+automatic	自动
+available	可用
+avoid the	避免
+backplane	背板
+balancing	均衡
+bandwidth	带宽
+basically	基本上
+binds the	绑定
+block the	阻断
+bootflash	引导闪存
+broadcast	广播
+check the	检查
+class-map	类映射
+clear the	清除
+collected	收集
+community	团体属性
+configure	配置
+connected	已连接
+contained	包含
+container	容器
+converted	已转换
+currently	当前
+data flow	数据流
+debug the	调试
+debugging	调试
+decreased	减少
+detection	检测
+determine	确定
+different	不同的
+directory	目录
+disabling	禁用
+discovers	发现
+discovery	发现
+displayed	显示
+drop rate	丢包率
+drops the	丢弃
+encrypted	已加密
+endpoints	端点
+enter the	进入
+establish	建立
+excluding	不包括
+filter-id	过滤 ID
+filtering	过滤
+following	以下
+for which	对此
+forwarded	转发
+from that	从该
+from this	从此
+functions	功能
+generally	通常
+generated	生成
+generates	生成
+grant the	授予
+guideline	指南
+heartbeat	心跳
+hold-down	抑制
+implement	实施
+important	重要
+increased	增加
+increases	增加
+indicated	指示
+indicates	指示
+installed	已安装
+instances	实例
+interface	接口
+intervals	间隔
+introduce	引入
+intrusion	入侵
+inventory	清单
+keepalive	保活
+less than	小于
+licensing	许可
+line card	线卡
+lists the	列出
+mac limit	MAC 地址数限制
+marks the	标记
+migration	迁移
+modifying	修改
+monitored	监控
+multicast	组播
+neighbors	邻居
+number of	数目
+occupying	占用
+optimized	优化
+optimizes	优化
+parameter	参数
+passwords	密码
+period of	周期为
+permitted	允许的
+portgroup	端口组
+prevented	防止
+privilege	特权
+procedure	过程
+processor	处理器
+protocols	协议
+providing	提供
+publishes	发布
+receiving	接收
+recording	记录
+recovered	恢复
+redirects	重定向
+redundant	冗余的
+registers	注册
+renew the	续订
+requested	请求
+reset the	重置
+resetting	重置
+resources	资源
+restricts	限制
+route-map	路由映射
+saves the	保存
+schedules	调度
+secondary	备
+selection	选择
+sends the	发送
+should be	应当
+signature	签名
+sometimes	有时
+specified	指定的
+specifies	指定
+stops the	停止
+streaming	流式
+summarize	汇总
+supported	支持的
+switching	交换
+telemetry	遥测
+terminate	终止
+tests the	测试
+the range	范围
+therefore	因此
+threshold	阈值
+to accept	接受
+to assign	分配
+to change	更改
+to create	创建
+to detect	检测
+to enable	启用
+to ensure	确保
+to expire	过期
+to export	导出
+to filter	过滤
+to import	导入
+to manage	管理
+to mirror	镜像
+to obtain	获取
+to record	记录
+to reduce	减少
+to reject	拒绝
+to reload	重新加载
+to remain	保持
+to remove	删除
+to report	报告
+to retain	保留
+to return	返回
+to revoke	撤销
+to select	选择
+to switch	交换
+to verify	验证
+translate	转换
+triggered	触发
+trust the	信任
+typically	通常
+uninstall	卸载
+untrusted	未信任的
+user EXEC	用户 EXEC
+usernames	用户名
+validated	已校验
+validates	校验
+views the	查看
+watermark	水位
+where the	其中
+which the	该
+while the	当
+with that	使用该
+with this	使用此
+Catalyst	Catalyst
+accepted	已接受
+activate	激活
+actually	实际上
+although	尽管
+argument	参数
+assigned	已分配
+at least	至少
+attempts	尝试
+based on	基于
+behavior	行为
+bridging	桥接
+capacity	容量
+captured	捕获
+captures	捕获
+changing	更改
+channels	通道
+checking	检查
+checksum	校验和
+classify	分类
+clearing	清除
+collects	收集
+commands	命令
+connects	连接
+contains	包含
+controls	控制
+converts	转换
+counters	计数器
+creating	创建
+critical	严重
+database	数据库
+decrease	减少
+defining	定义
+deleting	删除
+deny the	拒绝
+detected	检测到
+disabled	禁用
+disables	禁用
+discover	发现
+displays	显示
+distance	距离
+does not	不
+enabling	启用
+encrypts	加密
+endpoint	端点
+entering	进入
+equal to	等于
+examples	示例
+excludes	排除
+existing	现有的
+exit the	退出
+exported	导出
+external	外部
+facility	设施
+failover	故障切换
+features	特性
+file-url	文件 URL
+filename	文件名
+filtered	过滤
+firewall	防火墙
+firmware	固件
+flooding	泛洪
+for that	为此
+for this	为此
+forwards	转发
+from the	从
+function	功能
+generate	生成
+graceful	平滑
+hardware	硬件
+holdtime	保持时间
+identify	识别
+identity	身份
+imported	导入
+improves	改善
+in which	其中
+inactive	非活动
+included	包括
+includes	包括
+increase	增加
+indicate	指示
+installs	安装
+instance	实例
+internal	内部
+interval	间隔
+isolates	隔离
+keywords	关键字
+learning	学习
+linecard	线卡
+locators	定位器
+logs the	记录
+manually	手工
+maps the	映射
+matching	匹配
+messages	消息
+mirrored	镜像
+modified	修改
+modifies	修改
+monitors	监控
+multiple	多个
+neighbor	邻居
+networks	网络
+next-hop	下一跳
+normally	通常
+obtained	获取
+occupies	占用
+only the	仅
+optimize	优化
+optional	可选
+password	密码
+physical	物理
+platform	平台
+policies	策略
+policing	监管
+possible	可能
+prefixes	前缀
+prevents	防止
+previous	先前
+prior to	在…之前
+priority	优先级
+protocol	协议
+provided	提供
+provides	提供
+queueing	排队
+range of	范围
+received	接收
+receives	接收
+recorded	记录
+recovers	恢复
+redirect	重定向
+referred	称为
+register	注册
+rejected	拒绝
+released	已释放
+releases	释放
+reloaded	重新加载
+removing	删除
+reported	报告
+requests	请求
+required	必需
+requires	要求
+reserved	保留的
+reserves	保留
+resolved	已解析
+resolves	解析
+resource	资源
+responds	响应
+response	响应
+restarts	重启
+restconf	RESTCONF
+restored	已恢复
+restores	恢复
+restrict	限制
+returned	返回
+schedule	调度
+secondly	其次
+securely	安全地
+security	安全
+segments	段
+selected	选定的
+separate	独立
+sequence	序列
+services	服务
+sessions	会话
+sets the	设置
+severity	严重级别
+show the	显示
+snooping	侦听
+software	软件
+spanning	生成树
+specific	特定
+spectrum	频谱
+supernet	超网
+supports	支持
+switched	交换
+switches	交换机
+that the	该
+then the	则
+time-out	超时
+timeouts	超时
+to allow	允许
+to apply	应用
+to audit	审计
+to avoid	避免
+to check	检查
+to clear	清除
+to enter	进入
+to learn	学习
+to limit	限制
+to match	匹配
+to occur	发生
+to query	查询
+to reset	重置
+to route	路由
+to start	启动
+to trust	信任
+topology	拓扑
+tracking	跟踪
+triggers	触发
+tunneled	隧道化
+underlay	底层网络
+upgraded	已升级
+upgrades	升级
+username	用户名
+validate	校验
+verified	已验证
+verifies	验证
+warnings	警告
+when the	当
+wireless	无线
+with the	使用
+workflow	工作流程
+accepts	接受
+actions	动作
+add the	添加
+address	地址
+against	针对
+airtime	空口时间
+allowed	允许的
+already	已经
+and the	和
+another	另一个
+antenna	天线
+applied	已应用
+applies	应用
+archive	归档
+as-path	AS 路径
+assigns	分配
+at most	至多
+at this	在此
+attacks	攻击
+attempt	尝试
+audited	审计
+average	平均值
+backups	备份
+because	因为
+between	之间
+binding	绑定
+bridged	桥接
+bridges	桥接
+buffers	缓冲区
+by this	通过此
+capture	抓包
+caution	警告
+certain	某些
+changed	更改
+changes	更改
+channel	信道
+chassis	机箱
+checked	检查
+chooses	选择
+classes	类
+cleared	清除
+clients	客户端
+collect	收集
+command	命令
+connect	连接
+contain	包含
+control	控制
+convert	转换
+created	创建
+creates	创建
+current	当前
+decrypt	解密
+default	缺省
+defined	定义的
+defines	定义
+deleted	删除
+deletes	删除
+detects	检测
+devices	设备
+dial-in	拨入
+dialout	拨出
+disable	禁用
+discard	丢弃
+display	显示
+dropped	丢弃
+dynamic	动态
+enabled	启用
+enables	启用
+encrypt	加密
+ensured	确保
+ensures	确保
+entries	表项
+example	示例
+exclude	排除
+expired	已过期
+expires	过期
+exports	导出
+feature	特性
+filters	过滤
+finally	最后
+firstly	首先
+form of	形式为
+forward	转发
+further	进一步
+gateway	网关
+general	通用
+greater	更大
+highest	最高
+history	历史
+however	但是
+imports	导入
+improve	改善
+in that	在该
+in this	在此
+include	包括
+ingress	入方向
+initial	初始
+install	安装
+instead	相反
+invalid	无效
+is used	用于
+isolate	隔离
+keyword	关键字
+latency	时延
+learned	学习到的
+license	许可证
+limited	受限的
+locator	定位器
+logging	日志
+logical	逻辑
+managed	管理的
+manages	管理
+mapping	映射
+marking	标记
+matched	匹配的
+matches	匹配
+maximum	最大
+members	成员
+message	消息
+metrics	度量值
+migrate	迁移
+minimum	最小
+minutes	分钟
+mirrors	镜像
+modules	模块
+monitor	监控
+must be	必须
+neither	都不
+netconf	NETCONF
+netflow	NetFlow
+network	网络
+nexthop	下一跳
+no form	no 形式
+nonstop	不间断
+not the	非
+numbers	编号
+obtains	获取
+of that	该
+of this	此
+offered	提供
+on that	在该
+on this	在此
+options	选项
+overlay	叠加网络
+package	软件包
+packets	报文
+payload	载荷
+permits	允许
+polices	监管
+polling	轮询
+prevent	防止
+primary	主要
+private	私有
+provide	提供
+publish	发布
+queried	查询
+queries	查询
+queuing	排队
+quickly	快速
+receive	接收
+records	记录
+recover	恢复
+reduced	减少
+reduces	减少
+rejects	拒绝
+release	版本
+reloads	重新加载
+removed	删除
+removes	删除
+reports	报告
+request	请求
+require	要求
+reserve	保留
+resolve	解析
+respond	响应
+restart	重启
+restore	恢复
+retries	重试
+returns	返回
+reverse	反向
+revoked	已撤销
+revokes	撤销
+roaming	漫游
+routers	路由器
+routing	路由
+running	运行中
+scripts	脚本
+seconds	秒
+segment	段
+selects	选择
+sending	发送
+servers	服务器
+service	服务
+session	会话
+set the	设置
+setting	设置
+several	若干
+shaping	整形
+sources	源
+specify	指定
+standby	备用
+started	已启动
+startup	启动
+station	站点
+stopped	已停止
+submode	子模式
+subslot	子槽
+such as	例如
+summary	摘要
+support	支持
+testing	测试
+through	通过
+timeout	超时
+to bind	绑定
+to copy	复制
+to drop	丢弃
+to exit	退出
+to list	列出
+to mark	标记
+to save	保存
+to send	发送
+to stop	停止
+to test	测试
+to that	到该
+to this	对此
+to view	查看
+towards	朝
+tracked	跟踪
+traffic	流量
+trigger	触发
+trusted	信任的
+tunnels	隧道
+type of	类型为
+unicast	单播
+upgrade	升级
+use the	使用
+used to	用于
+usually	通常
+various	各种
+version	版本
+virtual	虚拟
+warning	警告
+whether	是否
+will be	将
+without	不使用
+accept	接受
+access	访问
+across	跨越
+action	动作
+active	主用
+adding	添加
+allows	允许
+always	总是
+around	周围
+assign	分配
+attack	攻击
+audits	审计
+avoids	避免
+backed	备份
+backup	备
+before	之前
+blocks	块
+bridge	网桥
+buffer	缓冲区
+bundle	软件包
+campus	园区
+can be	可以
+caveat	注意事项
+change	更改
+checks	检查
+choose	选择
+chosen	选定的
+clears	清除
+client	客户端
+copied	复制
+copies	复制
+create	创建
+define	定义
+delete	删除
+denied	拒绝
+denies	拒绝
+detail	详细信息
+detect	检测
+device	设备
+do not	不要
+docker	Docker
+due to	由于
+duplex	双工
+during	期间
+egress	出方向
+either	任一
+enable	启用
+ensure	确保
+enters	进入
+entire	整个
+errors	错误
+events	事件
+expire	到期
+export	导出
+fabric	交换网板
+filter	过滤
+folder	文件夹
+format	格式
+frames	帧
+global	全局
+groups	组
+header	报头
+health	健康
+if the	如果
+if you	如果
+images	镜像
+import	导入
+inputs	输入
+is not	不是
+isakmp	ISAKMP
+jitter	抖动
+labels	标签
+lastly	最后
+latest	最新
+learns	学习
+length	长度
+levels	级别
+limits	限制
+listed	列出
+logged	已记录
+mainly	主要
+manage	管理
+manual	手工
+mapped	已映射
+marked	已标记
+marker	标记
+master	主
+may be	可以
+medium	中
+member	成员
+memory	内存
+meraki	Meraki
+metric	度量值
+mirror	镜像
+modify	修改
+module	模块
+mostly	主要
+namely	即
+normal	正常
+number	编号
+obtain	获取
+occupy	占用
+of the	的
+offers	提供
+on the	在
+option	选项
+or the	或
+output	输出
+packet	报文
+period	时间段
+permit	允许
+poison	毒化
+police	监管
+policy	策略
+prefix	前缀
+public	公有
+python	Python
+queued	排队
+queues	队列
+radius	RADIUS
+random	随机
+ranges	范围
+rarely	很少
+rather	而是
+record	记录
+reduce	减少
+refers	引用
+reject	拒绝
+reload	重新加载
+remark	重标记
+remote	远程
+remove	删除
+rename	重命名
+renews	续订
+report	报告
+resets	重置
+resume	恢复
+return	返回
+revoke	撤销
+routed	路由
+router	路由器
+routes	路由
+safely	安全地
+saving	保存
+script	脚本
+sd-wan	SD-WAN
+second	第二
+secret	密钥
+secure	安全的
+select	选择
+sensor	传感器
+server	服务器
+set of	一组
+shapes	整形
+should	应
+simply	仅
+slowly	缓慢
+source	源
+starts	启动
+static	静态
+status	状态
+subnet	子网
+switch	交换机
+syntax	语法
+syslog	Syslog
+system	系统
+tables	表
+tacacs	TACACS
+telnet	Telnet
+tested	测试
+threat	威胁
+timers	定时器
+to add	添加
+to log	记录日志
+to map	映射
+to set	设置
+to the	到
+to use	使用
+toward	朝
+tracks	跟踪
+tunnel	隧道
+unbind	解绑定
+unless	除非
+values	值
+verify	验证
+viewed	查看
+weight	权重
+window	窗口
+within	在…内
+about	关于
+above	上方
+added	添加
+after	之后
+again	再次
+allow	允许
+among	之中
+apply	应用
+audit	审计
+avoid	避免
+being	为
+below	下方
+binds	绑定
+block	块
+bound	已绑定
+brief	简要
+burst	突发
+cache	缓存
+check	检查
+class	类
+clear	清除
+cloud	云
+could	可以
+debug	调试
+delay	延迟
+dot1x	802.1X
+drops	丢弃
+dwell	驻留
+eapol	EAPOL
+early	早期
+eigrp	EIGRP
+enter	进入
+entry	表项
+error	错误
+event	事件
+every	每个
+exits	退出
+files	文件
+first	第一
+flash	闪存
+flows	流
+flush	清空
+frame	帧
+group	组
+guest	访客
+guide	指南
+hello	Hello 报文
+hosts	主机
+https	HTTPS
+image	镜像
+input	输入
+ipsec	IPsec
+label	标签
+learn	学习
+least	最少
+level	级别
+limit	上限
+links	链路
+lists	列表
+local	本地
+lower	较低
+marks	标记
+match	匹配
+might	可以
+modes	模式
+names	名称
+never	从不
+nodes	节点
+notes	注意事项
+nvram	NVRAM
+offer	提供
+often	经常
+other	其他
+patch	补丁
+paths	路径
+pause	暂停
+peers	对等体
+ports	端口
+power	电源
+purge	清除
+query	查询
+queue	队列
+radio	射频
+range	范围
+refer	引用
+renew	续订
+reset	重置
+retry	重试
+roles	角色
+route	路由
+saved	已保存
+saves	保存
+sends	发送
+shall	将
+shape	整形
+shows	显示
+since	自从
+slots	槽位
+smart	智能
+speed	速率
+start	启动
+state	状态
+steps	步骤
+still	仍然
+stops	停止
+storm	风暴
+table	表
+tests	测试
+their	它们的
+these	这些
+those	那些
+timer	定时器
+total	总数
+trace	跟踪
+track	跟踪
+traps	Trap 通知
+trunk	干道
+trust	信任
+under	在…下
+until	直到
+up to	最多
+usage	使用
+users	用户
+using	使用
+valid	有效
+value	值
+views	查看
+vlans	VLAN
+where	何处
+which	其中
+while	当
+whole	整个
+would	将
+zones	区域
+adds	添加
+also	也
+band	频段
+been	为
+bind	绑定
+both	两者
+copy	复制
+cost	开销
+data	数据
+deny	拒绝
+dhcp	DHCP
+disk	磁盘
+dnac	DNA Center
+does	
+drop	丢弃
+dscp	DSCP
+e.g.	例如
+each	每个
+edge	边缘
+else	否则
+etc.	等等
+even	甚至
+evpn	EVPN
+exit	退出
+file	文件
+flow	流
+from	从
+grpc	gRPC
+hash	哈希
+have	有
+high	高
+hold	保持
+host	主机
+http	HTTP
+i.e.	即
+igmp	IGMP
+into	到
+isis	IS-IS
+issu	在线软件升级
+just	仅
+keys	密钥
+lacp	LACP
+last	最后
+less	较少
+link	链路
+lisp	LISP
+list	列表
+lldp	LLDP
+load	负载
+logs	日志
+loss	丢包
+many	许多
+maps	映射
+mark	标记
+mask	掩码
+mode	模式
+more	更多
+most	最多
+mpls	MPLS
+much	许多
+must	必须
+name	名称
+next	下一个
+node	节点
+note	注意
+once	一旦
+only	仅
+onto	到
+ospf	OSPF
+over	在…上
+pagp	PAgP
+path	路径
+peer	对等体
+poll	轮询
+port	端口
+rate	速率
+role	角色
+same	相同
+save	保存
+send	发送
+sent	发送
+sets	设置
+show	显示
+size	大小
+slot	槽位
+snmp	SNMP
+some	某些
+ssid	SSID
+step	步骤
+stop	停止
+such	这样的
+task	任务
+test	测试
+than	比
+that	该
+then	则
+they	它们
+this	此
+thus	因此
+time	时间
+trap	Trap 通知
+tree	树
+type	类型
+udld	UDLD
+upon	在…时
+used	使用
+user	用户
+view	查看
+vlan	VLAN
+vpls	VPLS
+were	为
+what	什么
+when	当
+will	将
+with	使用
+yang	YANG
+your	您的
+zone	区域
+aaa	AAA
+aci	ACI
+add	添加
+all	所有
+and	和
+any	任何
+api	API
+are	为
+bgp	BGP
+but	但
+can	可以
+cdp	CDP
+cos	CoS
+did	
+dna	DNA
+dns	DNS
+etr	ETR
+fan	风扇
+few	少数
+fog	雾计算
+for	用于
+had	有
+has	有
+how	如何
+ike	IKE
+iox	IOx
+itr	ITR
+its	其
+key	密钥
+lan	LAN
+ldp	LDP
+log	日志
+low	低
+mac	MAC
+man	MAN
+map	映射表
+may	可以
+mld	MLD
+mtu	MTU
+new	新
+non	非
+not	不
+ntp	NTP
+own	自身
+per	每
+pim	PIM
+qos	QoS
+rip	RIP
+rum	使用量报告
+sdk	SDK
+set	设置
+ssh	SSH
+ssl	SSL
+the	
+tls	TLS
+too	也
+use	使用
+via	通过
+vpn	VPN
+vrf	VRF
+wan	WAN
+was	为
+who	谁
+why	为何
+wpa	WPA
+xtr	xTR
+yes	yes
+yet	尚未
+you	您
+an	
+ap	AP
+as	作为
+at	在
+be	为
+by	通过
+do	
+if	如果
+in	在
+is	为
+it	它
+no	no
+of	的
+on	在
+or	或
+rd	RD
+rt	RT
+so	如此
+to	到
+vc	VC
+we	我们
+a	

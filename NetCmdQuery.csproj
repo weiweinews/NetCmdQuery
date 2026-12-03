@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>NetCmdQuery</RootNamespace>
+    <AssemblyName>NetCmdQuery</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+
+  <!-- 内置命令模板：gzip 压缩的 TAB 分隔文本，作为嵌入资源打进 exe。
+       为何不用 string[] 字面量：命令数已达九千余条，字面量数组会让单个方法体
+       超过 IL 的 64KB 上限，且 .NET 字符串以 UTF-16 存储会使 exe 体积翻倍。 -->
+  <ItemGroup>
+    <EmbeddedResource Include="cmdlib.template.dat">
+      <LogicalName>NetCmdQuery.cmdlib.template.dat</LogicalName>
+    </EmbeddedResource>
+    <!-- 离线翻译词典：gzip 压缩的 TSV，供“翻译说明”按钮即时使用 -->
+    <EmbeddedResource Include="cisco_dict.dat">
+      <LogicalName>NetCmdQuery.cisco_dict.dat</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- System.Text.Json 在 .NET Framework 4.8 中不是框架内置程序集，
+       必须引用微软官方 NuGet 包（非第三方）。仅在编译时使用。 -->
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,34 @@
+# 构建产物
+bin/
+obj/
+*.pdb
+*.cache
+*.user
+*.suo
+.vs/
+
+# 发布目录中的调试文件与重复的库文件（保留 exe）
+publish/*.pdb
+publish/*.config
+publish/cmdlib.json
+
+# 模板生成中间产物（由 build_resources.py 生成，不入库）
+cmdlib.template.txt
+cmdlib.template.dat
+cisco_dict.dat
+
+# 开发与验证临时目录
+.tools/
+diag-*/
+test-*/
+verify-*/
+single-test/
+
+# 运行时生成
+favorite.txt
+cmdlib.json.bak
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
